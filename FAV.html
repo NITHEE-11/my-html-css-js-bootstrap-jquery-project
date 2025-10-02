@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Explore Bengaluru</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f8f9fa;
+    }
+    header {
+      background-color: blue;
+      color: white;
+      padding: 2rem;
+      text-align: center;
+}
+    .Body{
+	background-color: grey;
+
+	}
+    
+    section {
+      padding: 2rem 0;
+    }
+    .attraction-img {
+      height: 200px;
+      object-fit: cover;
+    }
+    footer {
+      background-color: #343a40;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+
+    <h1>Explore Bengaluru</h1>
+    <p>The Garden City of India – Culture, Cuisine, and Creativity</p>
+  </header>
+
+  <div class="Body container">
+
+    <!-- Introduction -->
+    <section id="intro">
+      <h2>Introduction</h2>
+      <p>Bangalore, officially known as Bengaluru, is the capital of the southern Indian state of Karnataka and one of the most dynamic cities in India. Often referred to as the "Silicon Valley of India", it’s a major hub for information technology, startups, and innovation.
+</p>
+    </section>
+
+    <!-- Attractions -->
+    <section id="attractions">
+      <h2>Top Attractions</h2>
+      <div class="row">
+        <div class="col-md-4">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/6/6e/Lalbagh_Glasshouse.jpg" class="img-fluid attraction-img" alt="Lalbagh">
+          <h5>Lalbagh Botanical Garden</h5>
+          <p>Historic garden with exotic flora and a glasshouse modeled after London’s Crystal Palace.</p>
+        </div>
+        <div class="col-md-4">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Bangalore_Palace.jpg" class="img-fluid attraction-img" alt="Palace">
+          <h5>Bangalore Palace</h5>
+          <p>A Tudor-style palace with wood carvings and sprawling grounds.</p>
+        </div>
+        <div class="col-md-4">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/4/4e/Cubbon_Park.jpg" class="img-fluid attraction-img" alt="Cubbon Park">
+          <h5>Cubbon Park</h5>
+          <p>Green oasis in the city center, perfect for walks and relaxation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Restaurants -->
+    <section id="restaurants">
+      <h2>Best Restaurants & Cafes</h2>
+      <ul class="list-group">
+        <li class="list-group-item"><strong>Toit</strong> – Craft beer & continental cuisine. rating: 4.5/5 – Indiranagar</li>
+        <li class="list-group-item"><strong>CTR</strong> – Legendary Masala Dosa. Rating: 4.7/5 – Malleshwaram</li>
+        <li class="list-group-item"><strong>Airlines Hotel</strong> – Open-air South Indian classics. Rating: 4.3/5 – Lavelle Road</li>
+      </ul>
+    </section>
+
+    <!-- Things to Do -->
+    <section id="things-to-do">
+      <h2>Things to Do</h2>
+      <ul>
+        <li>Stroll through Cubbon Park</li>
+        <li>Shop at Commercial Street</li>
+        <li>Catch a play at Ranga Shankara</li>
+        <li>Visit art galleries like NGMA</li>
+      </ul>
+    </section>
+
+    <!-- Local Events -->
+    <section id="events">
+      <h2>Local Events</h2>
+      <p><strong>Bangalore Habba</strong> – A cultural festival with music, dance, and art.</p>
+      <p><strong>Karaga Festival</strong> – A centuries-old tradition celebrated in April.</p>
+      <p><strong>Comic Con Bengaluru</strong> – Pop culture celebration with cosplay and comics.</p>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact">
+      <h2>Contact Information</h2>
+      <p>For guided tours and hotel bookings, email: <a href="mailto:info@explorebengaluru.com">info@explorebengaluru.com</a></p>
+    </section>
+
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Explore Bengaluru. All rights reserved.</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+  <script>
+    $(document).ready(function(){
+      $(".list-group-item").hover(function(){
+        $(this).css("background-color", "#e9ecef");
+      }, function(){
+        $(this).css("background-color", "#fff");
+      });
+    });
+  </script>
+
+</body>
+</html>
